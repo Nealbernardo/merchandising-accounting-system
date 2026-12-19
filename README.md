@@ -1,5 +1,9 @@
 # Merchandising Accounting System
 
+# Merchandising Accounting System
+
+**[▶ Live demo](https://nealbernardo.github.io/merchandising-accounting-system/)**
+
 An accounting system for a merchandising business that runs in the browser. You record each transaction once, and the app builds the journal, the general ledger, the trial balance and the financial statements for the month from it. The sample data covers a store's books for October 2023.
 
 ![Merchandising Accounting System](screenshot.png)
